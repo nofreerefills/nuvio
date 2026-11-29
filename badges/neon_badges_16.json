@@ -321,8 +321,8 @@
 	  "tagStyle": "filled",
 	  "textColor": "#000000",
 	  "borderColor": "#ffffff",
-	  "tagColor": "#40ffffff",
-	  "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/v-dv.png"
+	  "tagColor": "#ffffff",
+	  "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/v-dv1.png"
 	},
 	{
 	  "groupId": "gv",
@@ -334,8 +334,8 @@
 	  "tagStyle": "filled",
 	  "textColor": "#000000",
 	  "borderColor": "#ffffff",
-	  "tagColor": "#40ffffff",
-	  "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/v-hdr.png"
+	  "tagColor": "#ffffff",
+	  "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/v-hdr1.png"
 	},
 	{
 	  "groupId": "gv",
@@ -346,9 +346,9 @@
 	  "type": "filter",
 	  "tagStyle": "filled",
 	  "textColor": "#000000",
-	  "borderColor": "#ffffff",
-	  "tagColor": "#40ffffff",
-	  "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/v-10bit.png"
+	  "borderColor": "#f97a00",
+	  "tagColor": "#40f97a00",
+	  "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/v-10bit1.png"
 	},
 	{
       "groupId": "gv",
@@ -517,7 +517,7 @@
       "textColor": "#000000",
       "borderColor": "#bbdefb",
       "tagColor": "#40bbdefb",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/sp-en.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/sp-dub.png"
     }
   ]
 }
