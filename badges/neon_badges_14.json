@@ -77,32 +77,6 @@
       "tagColor": "#40ff4d4d",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/sp-uncut1.png"
     },
-	{
-      "groupId": "gst",
-      "id": "sp-dual",
-      "name": "DUAL AUDIO",
-      "isEnabled": true,
-      "pattern": "(?s)^(?=.*⁣⁢‌⁠‍‍⁤)",
-      "type": "filter",
-      "tagStyle": "filled",
-      "textColor": "#000000",
-      "borderColor": "#bbdefb",
-      "tagColor": "#40bbdefb",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/sp-dual.png"
-    },
-	{
-      "groupId": "gst",
-      "id": "sp-dub",
-      "name": "DUBBED",
-      "isEnabled": true,
-      "pattern": "(?s)^(?=.*⁣⁢‍⁠‍‍⁤)",
-      "type": "filter",
-      "tagStyle": "filled",
-      "textColor": "#000000",
-      "borderColor": "#bbdefb",
-      "tagColor": "#40bbdefb",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/sp-dub.png"
-    },
     {
       "groupId": "gms",
       "id": "seadex-release",
@@ -518,6 +492,32 @@
       "borderColor": "#ff5e00",
       "tagColor": "#40ff5e00",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/st-cr.png"
+    },
+	{
+      "groupId": "gst",
+      "id": "sp-dual",
+      "name": "DUAL AUDIO",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣⁢‌⁠‍‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#bbdefb",
+      "tagColor": "#40bbdefb",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/sp-dual.png"
+    },
+	{
+      "groupId": "gst",
+      "id": "sp-dub",
+      "name": "DUBBED",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣⁢‍⁠‍‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#bbdefb",
+      "tagColor": "#40bbdefb",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/sp-dub.png"
     }
   ]
 }
