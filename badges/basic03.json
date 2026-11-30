@@ -121,7 +121,20 @@
       "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/basic/sp-uncut.png"
     },
-		{
+	{
+      "groupId": "spec",
+      "id": "sp-ext",
+      "name": "EXTENDED",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣⁡‍‍‍‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/basic/sp-ext.png"
+    },
+	{
       "groupId": "spec",
       "id": "sp-dual",
       "name": "DUAL AUDIO",
