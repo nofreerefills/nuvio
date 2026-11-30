@@ -121,6 +121,32 @@
       "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-uncut.png"
     },
+		{
+      "groupId": "spec",
+      "id": "sp-dual",
+      "name": "DUAL AUDIO",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣⁢‌⁠‍‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-dual.png"
+    },
+	{
+      "groupId": "spec",
+      "id": "sp-dub",
+      "name": "DUBBED",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣⁢‍⁠‍‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-en.png"
+    },
 	{
 	  "groupId": "vis",
 	  "id": "a-dv",
@@ -302,32 +328,6 @@
       "borderColor": "#000000",
       "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/st-cr.png"
-    },
-	{
-      "groupId": "spec",
-      "id": "sp-dual",
-      "name": "DUAL AUDIO",
-      "isEnabled": true,
-      "pattern": "(?s)^(?=.*⁣⁢‌⁠‍‍⁤)",
-      "type": "filter",
-      "tagStyle": "filled",
-      "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-dual.png"
-    },
-	{
-      "groupId": "spec",
-      "id": "sp-dub",
-      "name": "DUBBED",
-      "isEnabled": true,
-      "pattern": "(?s)^(?=.*⁣⁢‍⁠‍‍⁤)",
-      "type": "filter",
-      "tagStyle": "filled",
-      "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-en.png"
     }
   ]
 }
