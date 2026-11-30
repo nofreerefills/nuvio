@@ -314,7 +314,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/sp-dual.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-dual.png"
     },
 	{
       "groupId": "spec",
@@ -327,7 +327,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/sp-en.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-en.png"
     }
   ]
 }
