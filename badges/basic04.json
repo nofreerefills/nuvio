@@ -210,7 +210,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/v-imax.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/basic/v-imax.png"
     },
 	{
       "groupId": "vis",
@@ -223,7 +223,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/v-matte.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/basic/v-matte.png"
     },
 	{
       "groupId": "platform",
