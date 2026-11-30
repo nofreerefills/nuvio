@@ -25,8 +25,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#212121",
-      "tagColor": "#212121",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-great.png"
     },
 	{
@@ -38,8 +38,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#212121",
-      "tagColor": "#212121",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-good.png"
     },
 	{
@@ -51,8 +51,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#212121",
-      "tagColor": "#212121",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-okay.png"
     },
 	{
@@ -64,8 +64,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#212121",
-      "tagColor": "#212121",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-okay2.png"
     },
 	{
@@ -77,8 +77,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#212121",
-      "tagColor": "#212121",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-bad.png"
     },
 	{
@@ -90,8 +90,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#212121",
-      "tagColor": "#212121",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-edition.png"
     },
     {
@@ -103,8 +103,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#212121",
-      "tagColor": "#212121",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-uncut.png"
     }
   ]
