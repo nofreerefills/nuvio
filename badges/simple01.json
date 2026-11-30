@@ -1,0 +1,78 @@
+{
+  "groups": [
+    {
+      "borderColor": "#000000",
+      "color": "#000000",
+      "id": "rating",
+      "isExpanded": true,
+      "name": "Quality Rating"
+    }
+  ],
+  "filters": [
+    {
+      "groupId": "rating",
+      "id": "q-1",
+      "name": "Great",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‌‌‍‌‌‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#212121",
+      "tagColor": "#212121",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-great.png"
+    },
+	{
+      "groupId": "rating",
+      "id": "q-2",
+      "name": "Good",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‌‌‍‌‌‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#212121",
+      "tagColor": "#212121",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-good.png"
+    },
+	{
+      "groupId": "rating",
+      "id": "q-3",
+      "name": "Okay",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‌‌‍‌‌‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#212121",
+      "tagColor": "#212121",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-okay.png"
+    },
+	{
+      "groupId": "rating",
+      "id": "q-4",
+      "name": "Okay2",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‌‌‍‌‌‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#212121",
+      "tagColor": "#212121",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-okay2.png"
+    },
+	{
+      "groupId": "rating",
+      "id": "q-5",
+      "name": "Bad",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‌‌‍‌‌‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#212121",
+      "tagColor": "#212121",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-bad.png"
+    }
+  ]
+}
