@@ -41,7 +41,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/basic/q-great2.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/basic/q-great.png"
     },
 	{
       "groupId": "rating",
@@ -106,7 +106,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/basic/sp-edition.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/basic/sp-special.png"
     },
     {
       "groupId": "spec",
