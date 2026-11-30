@@ -6,6 +6,13 @@
       "id": "rating",
       "isExpanded": true,
       "name": "Quality Rating"
+    },
+	{
+      "borderColor": "#000000",
+      "color": "#000000",
+      "id": "spec",
+      "isExpanded": true,
+      "name": "Special Tags"
     }
   ],
   "filters": [
@@ -73,6 +80,32 @@
       "borderColor": "#212121",
       "tagColor": "#212121",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-bad.png"
+    },
+	{
+      "groupId": "gst",
+      "id": "sp-cut",
+      "name": "CUT",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‌‌‍‌‌‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#212121",
+      "tagColor": "#212121",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-edition.png"
+    },
+    {
+      "groupId": "gst",
+      "id": "sp-uncut",
+      "name": "UNCUT",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‌‌‌‍‌‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#212121",
+      "tagColor": "#212121",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-uncut.png"
     }
   ]
 }
