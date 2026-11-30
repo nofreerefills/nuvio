@@ -156,8 +156,8 @@
 	  "type": "filter",
 	  "tagStyle": "filled",
 	  "textColor": "#000000",
-	  "borderColor": "#f97a00",
-	  "tagColor": "#40f97a00",
+	  "borderColor": "#000000",
+      "tagColor": "#000000",
 	  "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/v-10bit1.png"
 	},
 	{
@@ -169,8 +169,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#f0c500",
-      "tagColor": "#40f0c500",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/v-imax.png"
     },
 	{
@@ -182,8 +182,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#f0c500",
-      "tagColor": "#40f0c500",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/v-matte.png"
     },
 	{
@@ -195,8 +195,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#e8302b",
-      "tagColor": "#40e8302b",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/st-nf.png"
     },
     {
@@ -208,8 +208,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#0779ff",
-      "tagColor": "#400779ff",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/st-amzn.png"
     },
     {
@@ -221,8 +221,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#cccccc",
-      "tagColor": "#40cccccc",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/st-aptv.png"
     },
     {
@@ -234,8 +234,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#0064fd",
-      "tagColor": "#400064fd",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/st-dsnp.png"
     },
     {
@@ -247,8 +247,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#aa1fff",
-      "tagColor": "#40aa1fff",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/st-hbo.png"
     },
     {
@@ -260,8 +260,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#1CE783",
-      "tagColor": "#401CE783",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/st-hulu.png"
     },
     {
@@ -273,8 +273,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#0064ff",
-      "tagColor": "#400064ff",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/st-pmtp.png"
     },
     {
@@ -286,8 +286,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#00d3f5",
-      "tagColor": "#4000d3f5",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/st-ma.png"
     },
     {
@@ -299,8 +299,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#ff5e00",
-      "tagColor": "#40ff5e00",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/st-cr.png"
     },
 	{
@@ -312,8 +312,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#bbdefb",
-      "tagColor": "#40bbdefb",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/sp-dual.png"
     },
 	{
@@ -325,8 +325,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#bbdefb",
-      "tagColor": "#40bbdefb",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/neon/sp-en.png"
     }
   ]
