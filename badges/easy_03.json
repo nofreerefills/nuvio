@@ -3,7 +3,7 @@
     {
       "borderColor": "#000000",
       "color": "#000000",
-      "id": "rating",
+      "id": "quality",
       "isExpanded": true,
       "name": "Quality Rating"
     },
@@ -31,7 +31,7 @@
   ],
   "filters": [
     {
-      "groupId": "rating",
+      "groupId": "quality",
       "id": "q-1",
       "name": "Great",
       "isEnabled": true,
@@ -44,7 +44,7 @@
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-great.png"
     },
 	{
-      "groupId": "rating",
+      "groupId": "quality",
       "id": "q-2",
       "name": "Good",
       "isEnabled": true,
@@ -57,7 +57,7 @@
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-good.png"
     },
 	{
-      "groupId": "rating",
+      "groupId": "quality",
       "id": "q-3",
       "name": "Okay",
       "isEnabled": true,
@@ -70,7 +70,7 @@
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-okay.png"
     },
 	{
-      "groupId": "rating",
+      "groupId": "quality",
       "id": "q-4",
       "name": "Okay2",
       "isEnabled": true,
@@ -80,10 +80,10 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-poor.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-okay2.png"
     },
 	{
-      "groupId": "rating",
+      "groupId": "quality",
       "id": "q-5",
       "name": "Bad",
       "isEnabled": true,
@@ -94,6 +94,19 @@
       "borderColor": "#000000",
       "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-bad.png"
+    },
+	{
+      "groupId": "quality",
+      "id": "lo-res",
+      "name": "LOW RES",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‍‌‍‌‍‍‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-lowres.png"
     },
 	{
       "groupId": "spec",
