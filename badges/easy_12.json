@@ -188,6 +188,32 @@
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/md-webrip.png"
     },
 	{
+      "groupId": "media",
+      "id": "m-lq",
+      "name": "Low Quality Source",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‍‌‍‌‌‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/md-lq.png"
+    },
+	{
+      "groupId": "media",
+      "id": "m-bad",
+      "name": "UNKNOWN",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‍‌‍‍‌‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/md-bad.png"
+    },
+	{
       "groupId": "spec",
       "id": "sp-uncut",
       "name": "UNCUT",
