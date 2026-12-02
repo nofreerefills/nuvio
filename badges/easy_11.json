@@ -10,6 +10,13 @@
 	{
       "borderColor": "#000000",
       "color": "#000000",
+      "id": "res",
+      "isExpanded": true,
+      "name": "Resolution"
+    },
+	{
+      "borderColor": "#000000",
+      "color": "#000000",
       "id": "media",
       "isExpanded": true,
       "name": "Source Media"
@@ -103,6 +110,32 @@
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-bad.png"
     },
 	{
+      "groupId": "res",
+      "id": "res-720p",
+      "name": "720p",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‌‍‍‍‌‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/res-720p.png"
+    },
+	{
+      "groupId": "res",
+      "id": "res-low",
+      "name": "LOW RES",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‍‌‍‌‍‍‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/res-low.png"
+    },
+	{
       "groupId": "media",
       "id": "m-remux",
       "name": "Remux",
@@ -113,7 +146,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/m-remux.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/md-remux.png"
     },
     {
       "groupId": "media",
@@ -126,7 +159,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/m-bluray.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/md-bluray.png"
     },
     {
       "groupId": "media",
@@ -139,7 +172,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/m-webdl.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/md-webdl.png"
     },
     {
       "groupId": "media",
@@ -152,20 +185,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/m-webrip.png"
-    },
-	{
-      "groupId": "q",
-      "id": "lo-res",
-      "name": "LOW RES",
-      "isEnabled": true,
-      "pattern": "(?s)^(?=.*⁣‌‍‌‍‌‍‍‍⁤)",
-      "type": "filter",
-      "tagStyle": "filled",
-      "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/spec-lowres.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/md-webrip.png"
     },
 	{
       "groupId": "spec",
