@@ -110,19 +110,6 @@
     },
 	{
       "groupId": "spec",
-      "id": "sp-cut",
-      "name": "CUT",
-      "isEnabled": true,
-      "pattern": "(?s)^(?=.*⁣‌‌‌‌‍‌‌‌⁤)",
-      "type": "filter",
-      "tagStyle": "filled",
-      "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/spec-special.png"
-    },
-    {
-      "groupId": "spec",
       "id": "sp-uncut",
       "name": "UNCUT",
       "isEnabled": true,
@@ -162,6 +149,19 @@
     },
 	{
       "groupId": "spec",
+      "id": "sp-cut",
+      "name": "CUT",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‌‌‍‌‌‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/spec-special.png"
+    },
+	{
+      "groupId": "spec",
       "id": "sp-dual",
       "name": "DUAL AUDIO",
       "isEnabled": true,
@@ -195,8 +195,8 @@
 	  "type": "filter",
 	  "tagStyle": "filled",
 	  "textColor": "#000000",
-	  "borderColor": "#ffffff",
-	  "tagColor": "#ffffff",
+	  "borderColor": "#000000",
+	  "tagColor": "#000000",
 	  "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/vis-dv.png"
 	},
 	{
@@ -208,8 +208,8 @@
 	  "type": "filter",
 	  "tagStyle": "filled",
 	  "textColor": "#000000",
-	  "borderColor": "#ffffff",
-	  "tagColor": "#ffffff",
+	  "borderColor": "#000000",
+	  "tagColor": "#000000",
 	  "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/vis-hdr.png"
 	},
 	{
