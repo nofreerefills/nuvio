@@ -10,6 +10,13 @@
 	{
       "borderColor": "#000000",
       "color": "#000000",
+      "id": "media",
+      "isExpanded": true,
+      "name": "Source Media"
+    },
+	{
+      "borderColor": "#000000",
+      "color": "#000000",
       "id": "spec",
       "isExpanded": true,
       "name": "Special Tags"
@@ -94,6 +101,58 @@
       "borderColor": "#000000",
       "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-bad.png"
+    },
+	{
+      "groupId": "media",
+      "id": "m-remux",
+      "name": "Remux",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‍‌‌‌‍‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/m-remux.png"
+    },
+    {
+      "groupId": "media",
+      "id": "m-bluray",
+      "name": "BluRay",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‍‌‌‌‍‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/m-bluray.png"
+    },
+    {
+      "groupId": "media",
+      "id": "m-webdl",
+      "name": "WEB-DL",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‍‌‌‍‌‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/m-webdl.png"
+    },
+    {
+      "groupId": "media",
+      "id": "m-webrip",
+      "name": "WEBRip",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣‌‌‍‌‌‍‌‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/m-webrip.png"
     },
 	{
       "groupId": "q",
