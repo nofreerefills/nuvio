@@ -55,7 +55,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-great.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/quality-great.png"
     },
 	{
       "groupId": "q",
@@ -68,7 +68,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-good.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/quality-good.png"
     },
 	{
       "groupId": "q",
@@ -81,7 +81,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-okay.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/quality-okay.png"
     },
 	{
       "groupId": "q",
@@ -94,7 +94,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-poor.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/quality-poor.png"
     },
 	{
       "groupId": "q",
@@ -107,7 +107,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/q-bad.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/quality-bad.png"
     },
 	{
       "groupId": "res",
