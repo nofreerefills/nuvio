@@ -435,6 +435,19 @@
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/plat-nuv.png"
     },
 	{
+      "groupId": "plat",
+      "id": "p-seadex",
+      "name": "SEADEX",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣⁡‌‍‌‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/plat-seadex.png"
+    },
+	{
       "groupId": "spec",
       "id": "sp-uncut",
       "name": "UNCUT",
