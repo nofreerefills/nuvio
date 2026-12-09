@@ -188,8 +188,8 @@
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/easy/source-bluray.png"
     },
 	{
-      "groupId": "res",
-      "id": "res-webhb",
+      "groupId": "source",
+      "id": "src-webhb",
       "name": "WEB High Bitrate",
       "isEnabled": true,
       "pattern": "(?s)^(?=.*⁣‌‌‌‍‍‌‍‌⁤)",
