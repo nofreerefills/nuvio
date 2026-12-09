@@ -127,7 +127,7 @@
       "id": "res-fhd",
       "name": "1080",
       "isEnabled": true,
-      "pattern": "(?s)^(?=.*⁣⁡‍⁠‍‌⁤)",
+      "pattern": "(?s)^(?=.*⁣⁡‌‌‍‌⁤)",
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
