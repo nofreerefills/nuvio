@@ -521,6 +521,32 @@
     },
 	{
       "groupId": "vis",
+      "id": "v-master",
+      "name": "Remaster",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣⁡⁠‌⁠‌⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/vis-master.png"
+    },
+	{
+      "groupId": "vis",
+      "id": "v-master4k",
+      "name": "4K Remaster",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣⁢‍‌‍‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/vis-master4k.png"
+    },
+	{
+      "groupId": "vis",
       "id": "v-matte",
       "name": "OPEN MATTE",
       "isEnabled": true,
@@ -583,32 +609,6 @@
       "borderColor": "#000000",
       "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-special.png"
-    },
-	{
-      "groupId": "sp",
-      "id": "sp-master",
-      "name": "Remaster",
-      "isEnabled": true,
-      "pattern": "(?s)^(?=.*⁣⁡‍‌‍‍⁤)",
-      "type": "filter",
-      "tagStyle": "filled",
-      "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-master.png"
-    },
-	{
-      "groupId": "sp",
-      "id": "sp-master4k",
-      "name": "4K Remaster",
-      "isEnabled": true,
-      "pattern": "(?s)^(?=.*⁣⁢‍‌‍‍⁤)",
-      "type": "filter",
-      "tagStyle": "filled",
-      "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-master4k.png"
     },
 	{
       "groupId": "lang",
