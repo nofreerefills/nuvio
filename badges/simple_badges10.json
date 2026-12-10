@@ -17,7 +17,7 @@
 	{
       "borderColor": "#000000",
       "color": "#000000",
-      "id": "source",
+      "id": "src",
       "isExpanded": true,
       "name": "Source Media"
     },
@@ -38,7 +38,7 @@
 	{
       "borderColor": "#000000",
       "color": "#000000",
-      "id": "spec",
+      "id": "sp",
       "isExpanded": true,
       "name": "Special Tags"
     },
