@@ -524,7 +524,7 @@
       "id": "v-master",
       "name": "Remaster",
       "isEnabled": true,
-      "pattern": "(?s)^(?=.*⁣⁡⁠‌⁠‌⁤)",
+      "pattern": "(?s)^(?=.*⁣⁡‍‍⁠‌⁤)",
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
