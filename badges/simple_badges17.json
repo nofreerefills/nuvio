@@ -181,6 +181,19 @@
       "tagColor": "#000000",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/src-remux.png"
     },
+	{
+      "groupId": "src",
+      "id": "src-remux",
+      "name": "Remux",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣⁡‍‌‌‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/src-remuxy.png"
+    },
     {
       "groupId": "src",
       "id": "src-bluray",
@@ -196,8 +209,21 @@
     },
 	{
       "groupId": "src",
+      "id": "src-bluray",
+      "name": "BluRay Low",
+      "isEnabled": true,
+      "pattern": "(?s)^(?=.*⁣⁡⁠‌‌‍⁤)",
+      "type": "filter",
+      "tagStyle": "filled",
+      "textColor": "#000000",
+      "borderColor": "#000000",
+      "tagColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/src-blurayy.png"
+    },
+	{
+      "groupId": "src",
       "id": "src-webhb",
-      "name": "WEB High Bitrate",
+      "name": "4K WEB HIGH",
       "isEnabled": true,
       "pattern": "(?s)^(?=.*⁣‌‌‌‍‍‌‍‌⁤)",
       "type": "filter",
@@ -210,7 +236,7 @@
     {
       "groupId": "src",
       "id": "src-webdl",
-      "name": "WEB-DL",
+      "name": "WEB",
       "isEnabled": true,
       "pattern": "(?s)^(?=.*⁣‌‌‍‌‌‍‌‌⁤)",
       "type": "filter",
@@ -223,7 +249,7 @@
     {
       "groupId": "src",
       "id": "src-webrip",
-      "name": "WEBRip",
+      "name": "WEB LOW",
       "isEnabled": true,
       "pattern": "(?s)^(?=.*⁣‌‌‍‌‌‍‌‍⁤)",
       "type": "filter",
