@@ -61,7 +61,7 @@
     {
       "groupId": "q",
       "id": "quality-1",
-      "name": "Great",
+      "name": "CHOICE",
       "isEnabled": true,
       "pattern": "(?s)^(?=.*⁣‌‍‌‍‌‌‌‌⁤)",
       "type": "filter",
@@ -69,7 +69,7 @@
       "textColor": "#000000",
       "borderColor": "#000000",
       "tagColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-best.png"
+      "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/q-choice.png"
     },
 	{
       "groupId": "q",
