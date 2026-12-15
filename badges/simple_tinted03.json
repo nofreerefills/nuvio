@@ -327,8 +327,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#e8302b",
+      "tagColor": "#40e8302b",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/plat-nf.png"
     },
     {
@@ -340,8 +340,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#0778fd",
+      "tagColor": "#400778fd",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/plat-amzn.png"
     },
     {
@@ -353,8 +353,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#c6dac2",
+      "tagColor": "#40c6dac2",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/plat-aptv.png"
     },
     {
@@ -366,8 +366,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#00eeee",
+      "tagColor": "#4000eeee",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/plat-dsnp.png"
     },
     {
@@ -379,8 +379,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#801ed1",
+      "tagColor": "#40801ed1",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/plat-hbo.png"
     },
     {
@@ -392,8 +392,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#1ce783",
+      "tagColor": "#401ce783",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/plat-hulu.png"
     },
     {
@@ -418,8 +418,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#2593ea",
+      "tagColor": "#402593ea",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/plat-ma.png"
     },
     {
@@ -431,8 +431,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#ff5e00",
+      "tagColor": "#40ff5e00",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/plat-cr.png"
     },
 	{
@@ -444,8 +444,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#989898",
+      "tagColor": "#40989898",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/plat-crit.png"
     },
 	{
@@ -457,8 +457,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#ff0100",
+      "tagColor": "#40ff0100",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/plat-sho.png"
     },
 	{
@@ -483,8 +483,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#f07602",
+      "tagColor": "#40f07602",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/plat-fand.png"
     },
 	{
@@ -574,8 +574,8 @@
 	  "type": "filter",
 	  "tagStyle": "filled",
 	  "textColor": "#000000",
-	  "borderColor": "#000000",
-      "tagColor": "#000000",
+	  "borderColor": "#c1cab0",
+      "tagColor": "#40c1cab0",
 	  "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/vis-10bit.png"
 	},
 	{
@@ -587,8 +587,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#92e3d4",
+      "tagColor": "#4092e3d4",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/vis-imax.png"
     },
 	{
@@ -600,8 +600,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#ff6ccf",
+      "tagColor": "#40ff6ccf",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-uncut.png"
     },
 	{
@@ -613,8 +613,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#ff6ccf",
+      "tagColor": "#40ff6ccf",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-ext.png"
     },
 	{
@@ -626,8 +626,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#ff6ccf",
+      "tagColor": "#40ff6ccf",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-dc.png"
     },
 	{
@@ -639,8 +639,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#ff6ccf",
+      "tagColor": "#40ff6ccf",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-anniv.png"
     },
 	{
@@ -665,8 +665,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#ff6ccf",
+      "tagColor": "#40ff6ccf",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/sp-special.png"
     },
 	{
@@ -678,8 +678,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#92e3d4",
+      "tagColor": "#4092e3d4",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/vis-rmaster.png"
     },
 	{
@@ -691,8 +691,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#92e3d4",
+      "tagColor": "#4092e3d4",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/vis-rmaster4k.png"
     },
 	{
@@ -704,8 +704,8 @@
       "type": "filter",
       "tagStyle": "filled",
       "textColor": "#000000",
-      "borderColor": "#000000",
-      "tagColor": "#000000",
+      "borderColor": "#92e3d4",
+      "tagColor": "#4092e3d4",
       "imageURL": "https://raw.githubusercontent.com/nofreerefills/nuvio/main/badges/simple/vis-matte.png"
     },
 	{
